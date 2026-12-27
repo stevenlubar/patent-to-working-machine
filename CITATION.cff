@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this skill in your work, please cite it."
+title: "From patent to working machine: a skill for Claude"
+type: software
+authors:
+  - family-names: Lubar
+    given-names: Steven
+version: 0.1.0
+license: MIT
